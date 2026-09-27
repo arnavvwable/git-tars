@@ -1499,6 +1499,11 @@
       "timestamp": "2026-09-27T12:55:26.144152",
       "commit": "a92e80f",
       "message": "refactor: tidy activity metadata"
+    },
+    {
+      "timestamp": "2026-09-27T12:55:26.144152",
+      "commit": "5283277",
+      "message": "docs: update activity notes"
     }
   ]
 }
