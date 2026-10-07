@@ -1784,6 +1784,11 @@
       "timestamp": "2026-10-07T16:15:01.835417",
       "commit": "c8b2d0e",
       "message": "docs: refresh activity metadata"
+    },
+    {
+      "timestamp": "2026-10-07T16:15:01.835417",
+      "commit": "2b79edd",
+      "message": "refactor: tidy activity metadata"
     }
   ]
 }
