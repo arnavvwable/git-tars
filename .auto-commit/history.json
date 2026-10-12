@@ -1949,6 +1949,11 @@
       "timestamp": "2026-10-12T06:23:03.938937",
       "commit": "885d06a",
       "message": "maintenance: refresh activity data"
+    },
+    {
+      "timestamp": "2026-10-12T06:23:03.938937",
+      "commit": "9ea6499",
+      "message": "refactor: tidy activity metadata"
     }
   ]
 }
