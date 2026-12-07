@@ -1,13 +1,13 @@
 {
-  "last_run": "2026-12-06",
-  "last_success": "2026-12-06",
-  "total_runs": 797,
-  "total_commits": 797,
-  "seed": 1251327151,
+  "last_run": "2026-12-07",
+  "last_success": "2026-12-07",
+  "total_runs": 798,
+  "total_commits": 798,
+  "seed": 81158403,
   "burst_state": {
-    "active": false,
+    "active": true,
     "end_date": null,
     "multiplier": null
   },
-  "commits_today": 15
+  "commits_today": 1
 }
