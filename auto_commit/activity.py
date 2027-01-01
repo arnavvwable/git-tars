@@ -21,6 +21,9 @@ _STATE_FILE = os.path.join(_AUTO_COMMIT_DIR, "state.json")
 _HISTORY_FILE = os.path.join(_AUTO_COMMIT_DIR, "history.json")
 
 
+_MAX_HISTORY_ENTRIES = 500
+
+
 def ensure_directory() -> None:
     """Ensure the .auto-commit directory exists."""
     os.makedirs(_AUTO_COMMIT_DIR, exist_ok=True)
@@ -151,9 +154,9 @@ def append_history(
 
     history["runs"].append(entry)
 
-    # Keep history manageable (last 1000 entries)
-    if len(history["runs"]) > 1000:
-        history["runs"] = history["runs"][-1000:]
+    # Keep history manageable and under the safety file size limit (100 KB)
+    if len(history["runs"]) > _MAX_HISTORY_ENTRIES:
+        history["runs"] = history["runs"][-_MAX_HISTORY_ENTRIES:]
 
     _save_json(_HISTORY_FILE, history)
     return history
